@@ -6,7 +6,7 @@ Here's how to get started. For alternative methods go [[here|Installation#altern
 
 ## Contribute
 
-For contributions see the [[Contribute]] guide.
+For contributions see the [[Home]] guide.
 
 ## Alternative methods
 
